@@ -1,2 +1,5 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+
+# Unity Library is auto-generated build cache - exclude from language stats
+Library/** linguist-vendored

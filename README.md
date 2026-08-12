@@ -4,7 +4,7 @@
 
 Wersja Unity: 2019.4.31f1 (LTS)
 
-Proceduralne generowanie siatki terenu na podstawie szumu Perlina, podzielonej na chunki i połączonej normalizacją. Zmienne parametry: skala, oktawy, stałość, lakunarność, unikalne ziarno, elementy terenu i nachylenie szumu (0-1).
+Za pomocą skryptów można generować siatkę terenu, wygenerowaną na postawie szumu Perlina i podzieloną na chunki, które są ze sobą złączone używając normalizacji. Za pomocą ustawień można zmienić parametry takie jak skala, oktawy, stałość i lakunarność, a także generować unikalne ziarno służące do generowania unikalnych siatek terenu. Można także zmieniać wyświetlanie się różnych elementów terenu i nachylenie pomiędzy wartościami szumu (0-1).
 
 [![License](https://img.shields.io/github/license/Wolren/ProceduralneGenerowanie)](LICENSE)
 [![Last commit](https://img.shields.io/github/last-commit/Wolren/ProceduralneGenerowanie)](https://github.com/Wolren/ProceduralneGenerowanie/commits)
